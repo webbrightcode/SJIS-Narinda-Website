@@ -124,7 +124,7 @@ export const TopHeader: React.FC = () => {
           <span className="h-3.5 w-px bg-white/15" />
 
           <a
-            href="https://portal.narinda.sjis.edu.bd/"
+            href="https://portal.sjisn.edu.bd/"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-amber-300 hover:text-white bg-white/5 hover:bg-white/10 border border-[#D4AF37]/30 hover:border-[#D4AF37]/60 font-semibold text-[11px] transition-all cursor-pointer shadow-xs group"

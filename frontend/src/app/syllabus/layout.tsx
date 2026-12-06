@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     title: 'Academic Syllabus & Curriculum Framework | SJIS Narinda',
     description:
       'Official Cambridge International syllabi and subject guidelines for St. Joseph International School, Narinda.',
-    url: 'https://sjis-narinda.edu.bd/syllabus',
+    url: 'https://sjisn.edu.bd/syllabus',
     siteName: 'St. Joseph International School',
     locale: 'en_US',
     type: 'website',

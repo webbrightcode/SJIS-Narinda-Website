@@ -4,7 +4,7 @@ set -e
 # ==============================================================================
 # St. Joseph International School, Narinda (SJIS)
 # Zero-Downtime Pull & Deploy Automation Script
-# Target: narinda.sjis.edu.bd
+# Target: sjisn.edu.bd
 #
 # Ensures the live website remains 100% operational and responsive while:
 # 1. Pulling latest code changes from GitHub

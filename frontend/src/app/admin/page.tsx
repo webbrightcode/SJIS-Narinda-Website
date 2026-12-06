@@ -3534,7 +3534,7 @@ export default function AdminDashboardPage() {
                 {/* Bottom Action Bar */}
                 <div className="pt-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-t border-slate-100">
                   <div className="text-xs text-slate-500">
-                    All modifications update immediately on <span className="font-semibold text-slate-800">https://narinda.sjis.edu.bd/admission</span>.
+                    All modifications update immediately on <span className="font-semibold text-slate-800">https://sjisn.edu.bd/admission</span>.
                   </div>
 
                   <Button

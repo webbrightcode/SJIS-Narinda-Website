@@ -120,7 +120,7 @@ export default function AdmissionPage() {
 
           <div className="mt-5 flex flex-wrap items-center justify-center gap-3">
             <a
-              href="https://portal.narinda.sjis.edu.bd/"
+              href="https://portal.sjisn.edu.bd/"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 hover:bg-white/10 border border-amber-400/30 text-amber-300 text-xs font-semibold transition-all shadow-sm group"

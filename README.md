@@ -69,7 +69,7 @@ npm run dev
 
 ---
 
-## 🚀 One-Command Production Deployment (`narinda.sjis.edu.bd`)
+## 🚀 One-Command Production Deployment (`sjisn.edu.bd`)
 
 The application is completely configured and automated for instant one-command production deployment using **Docker Compose** or **Native VPS (systemd + Nginx)**.
 
@@ -91,7 +91,7 @@ To deploy the entire stack (PostgreSQL 16, Django 6 Gunicorn API, Next.js 16 Sta
 7. Configures Nginx with reverse proxy routing, SSL bootstrap, 50MB upload limits, and HTTP/2.
 
 #### Optional: Automatic Let's Encrypt SSL Provisioning
-To issue free trusted Let's Encrypt SSL certificates for `narinda.sjis.edu.bd`:
+To issue free trusted Let's Encrypt SSL certificates for `sjisn.edu.bd`:
 ```bash
 ./deploy.sh --ssl
 ```
@@ -104,15 +104,15 @@ If deploying directly to a cloud VPS without Docker:
 ```bash
 sudo ./setup_production.sh
 ```
-This automatically configures the Python virtualenv, runs migrations, creates the admin, seeds data, builds Next.js standalone, and provisions `sjis-backend.service`, `sjis-frontend.service`, and `/etc/nginx/sites-available/narinda.sjis.edu.bd`.
+This automatically configures the Python virtualenv, runs migrations, creates the admin, seeds data, builds Next.js standalone, and provisions `sjis-backend.service`, `sjis-frontend.service`, and `/etc/nginx/sites-available/sjisn.edu.bd.conf`.
 
 ---
 
 ## 🌐 Production URLs & Endpoints
-- **Public Portal**: `https://narinda.sjis.edu.bd`
-- **Pro Admin Control Center**: `https://narinda.sjis.edu.bd/admin`
-- **Django Admin Console**: `https://narinda.sjis.edu.bd/django-admin/`
-- **REST API Diagnostics**: `https://narinda.sjis.edu.bd/api/system-diagnostics/`
+- **Public Portal**: `https://sjisn.edu.bd`
+- **Pro Admin Control Center**: `https://sjisn.edu.bd/admin`
+- **Django Admin Console**: `https://sjisn.edu.bd/django-admin/`
+- **REST API Diagnostics**: `https://sjisn.edu.bd/api/system-diagnostics/`
 
 ## 🔑 Default Administrator Credentials
 - **Username**: `SjisN_Admin` (configurable via `DJANGO_SUPERUSER_USERNAME`)

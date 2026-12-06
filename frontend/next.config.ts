@@ -18,15 +18,15 @@ const nextConfig: NextConfig = {
     remotePatterns: [
       {
         protocol: 'https',
-        hostname: 'narinda.sjis.edu.bd',
+        hostname: 'sjisn.edu.bd',
       },
       {
         protocol: 'http',
-        hostname: 'narinda.sjis.edu.bd',
+        hostname: 'sjisn.edu.bd',
       },
       {
         protocol: 'https',
-        hostname: 'www.narinda.sjis.edu.bd',
+        hostname: 'www.sjisn.edu.bd',
       },
       {
         protocol: 'https',

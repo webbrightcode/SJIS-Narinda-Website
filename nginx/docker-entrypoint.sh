@@ -1,7 +1,7 @@
 #!/bin/sh
 set -e
 
-DOMAIN="narinda.sjis.edu.bd"
+DOMAIN="sjisn.edu.bd"
 CERT_DIR="/etc/letsencrypt/live/$DOMAIN"
 CERT_FILE="$CERT_DIR/fullchain.pem"
 KEY_FILE="$CERT_DIR/privkey.pem"

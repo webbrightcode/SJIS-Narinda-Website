@@ -107,7 +107,7 @@ export const Footer: React.FC = () => {
               ))}
               <li>
                 <a
-                  href="https://portal.narinda.sjis.edu.bd/"
+                  href="https://portal.sjisn.edu.bd/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-amber-400 hover:text-amber-300 font-semibold transition-colors flex items-center gap-1.5 pt-1"
@@ -258,7 +258,7 @@ export const Footer: React.FC = () => {
             </Link>
             <span className="text-slate-600">|</span>
             <a
-              href="https://portal.narinda.sjis.edu.bd/"
+              href="https://portal.sjisn.edu.bd/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-amber-400 hover:text-amber-300 font-semibold transition-colors flex items-center gap-1"

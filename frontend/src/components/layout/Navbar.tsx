@@ -473,7 +473,7 @@ export const Navbar: React.FC = () => {
             {/* Portal Link */}
             <div className="pt-3 space-y-2.5 border-t border-white/10 mt-3">
               <a
-                href="https://portal.narinda.sjis.edu.bd/"
+                href="https://portal.sjisn.edu.bd/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-white/5 border border-amber-400/30 text-amber-300 hover:bg-white/10 text-sm font-bold transition-colors cursor-pointer"

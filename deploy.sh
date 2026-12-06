@@ -4,7 +4,7 @@ set -e
 # ==============================================================================
 # St. Joseph International School, Narinda (SJIS)
 # One-Command Production Deployment Script
-# Target Domain: narinda.sjis.edu.bd
+# Target Domain: sjisn.edu.bd
 # ==============================================================================
 
 CYAN='\033[0;36m'
@@ -15,7 +15,7 @@ NC='\033[0m' # No Color
 
 echo -e "${CYAN}====================================================================${NC}"
 echo -e "${CYAN}  ST. JOSEPH INTERNATIONAL SCHOOL, NARINDA (SJIS)                   ${NC}"
-echo -e "${CYAN}  Full-Stack Production Deployment Engine - Domain: narinda.sjis.edu.bd${NC}"
+echo -e "${CYAN}  Full-Stack Production Deployment Engine - Domain: sjisn.edu.bd    ${NC}"
 echo -e "${CYAN}====================================================================${NC}"
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
@@ -189,10 +189,10 @@ docker image prune -f > /dev/null 2>&1 || true
 
 # 6. Optional SSL Provisioning
 if [ "$1" == "--ssl" ]; then
-    echo -e "\n${CYAN}[4/4] Requesting Let's Encrypt SSL certificate for narinda.sjis.edu.bd...${NC}"
+    echo -e "\n${CYAN}[4/4] Requesting Let's Encrypt SSL certificate for sjisn.edu.bd...${NC}"
     $COMPOSE run --rm certbot certonly --webroot \
         --webroot-path=/var/www/certbot \
-        -d narinda.sjis.edu.bd -d www.narinda.sjis.edu.bd \
+        -d sjisn.edu.bd -d www.sjisn.edu.bd \
         --email "${DJANGO_SUPERUSER_EMAIL:-admin@sjis-narinda.edu.bd}" \
         --agree-tos --no-eff-email || true
     $COMPOSE exec nginx nginx -s reload || true
@@ -207,10 +207,10 @@ fi
 echo -e "\n${GREEN}====================================================================${NC}"
 echo -e "${GREEN}  ✓ SJIS NARINDA IS READY FOR PRODUCTION USE!                       ${NC}"
 echo -e "${GREEN}====================================================================${NC}"
-echo -e "  🌐 Public Portal:             ${CYAN}https://narinda.sjis.edu.bd${NC}"
-echo -e "  🛡️  Pro Admin Control Center:  ${CYAN}https://narinda.sjis.edu.bd/admin${NC}"
-echo -e "  ⚙️  Django Admin Console:      ${CYAN}https://narinda.sjis.edu.bd/django-admin/${NC}"
-echo -e "  🔌 API Diagnostic Endpoint:   ${CYAN}https://narinda.sjis.edu.bd/api/system-diagnostics/${NC}"
+echo -e "  🌐 Public Portal:             ${CYAN}https://sjisn.edu.bd${NC}"
+echo -e "  🛡️  Pro Admin Control Center:  ${CYAN}https://sjisn.edu.bd/admin${NC}"
+echo -e "  ⚙️  Django Admin Console:      ${CYAN}https://sjisn.edu.bd/django-admin/${NC}"
+echo -e "  🔌 API Diagnostic Endpoint:   ${CYAN}https://sjisn.edu.bd/api/system-diagnostics/${NC}"
 echo -e "--------------------------------------------------------------------"
 echo -e "  🔑 Administrator Credentials:"
 echo -e "     Username:  ${YELLOW}SjisN_Admin${NC}"

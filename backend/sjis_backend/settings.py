@@ -13,7 +13,7 @@ DEBUG = os.getenv('DEBUG', 'True') == 'True'
 
 allowed_hosts_env = os.getenv(
     'ALLOWED_HOSTS',
-    'narinda.sjis.edu.bd,www.narinda.sjis.edu.bd,localhost,127.0.0.1,backend,web'
+    'sjisn.edu.bd,www.sjisn.edu.bd,localhost,127.0.0.1,backend,web'
 )
 ALLOWED_HOSTS = [h.strip() for h in allowed_hosts_env.split(',') if h.strip()]
 if '*' in ALLOWED_HOSTS:
@@ -154,7 +154,7 @@ REST_FRAMEWORK = {
 # CORS Configuration for Next.js frontend
 cors_origins_env = os.getenv(
     'CORS_ALLOWED_ORIGINS',
-    'https://narinda.sjis.edu.bd,http://narinda.sjis.edu.bd,https://www.narinda.sjis.edu.bd,http://localhost:3000,http://127.0.0.1:3000'
+    'https://sjisn.edu.bd,http://sjisn.edu.bd,https://www.sjisn.edu.bd,http://localhost:3000,http://127.0.0.1:3000'
 )
 CORS_ALLOWED_ORIGINS = [o.strip() for o in cors_origins_env.split(',') if o.strip()]
 if os.getenv('FRONTEND_URL'):
@@ -168,7 +168,7 @@ CORS_ALLOW_ALL_ORIGINS = DEBUG and os.getenv('CORS_ALLOW_ALL', 'False') == 'True
 # CSRF Trusted Origins (Mandatory for Django 4.0+ when behind reverse proxy or HTTPS)
 csrf_origins_env = os.getenv(
     'CSRF_TRUSTED_ORIGINS',
-    'https://narinda.sjis.edu.bd,http://narinda.sjis.edu.bd,https://www.narinda.sjis.edu.bd,http://localhost:3000,http://127.0.0.1:3000'
+    'https://sjisn.edu.bd,http://sjisn.edu.bd,https://www.sjisn.edu.bd,http://localhost:3000,http://127.0.0.1:3000'
 )
 CSRF_TRUSTED_ORIGINS = [o.strip() for o in csrf_origins_env.split(',') if o.strip()]
 if os.getenv('FRONTEND_URL'):

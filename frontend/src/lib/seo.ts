@@ -8,7 +8,7 @@ import type { Metadata } from 'next';
  * deliberately includes "Narinda" / "Old Dhaka" / "Holy Cross" so search engines
  * attribute this site to the Narinda campus only.
  */
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://narinda.sjis.edu.bd').replace(/\/$/, '');
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://sjisn.edu.bd').replace(/\/$/, '');
 
 export const SCHOOL = {
   name: 'St. Joseph International School, Narinda',
@@ -229,7 +229,7 @@ export function admissionFaqJsonLd() {
         name: 'How can parents submit an admission inquiry?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Parents can fill out the online admission inquiry form at https://narinda.sjis.edu.bd/admission or visit the admissions office at the campus from Sunday to Thursday during working hours.',
+          text: 'Parents can fill out the online admission inquiry form at https://sjisn.edu.bd/admission or visit the admissions office at the campus from Sunday to Thursday during working hours.',
         },
       },
       {

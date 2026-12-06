@@ -4,7 +4,7 @@ set -e
 # ==============================================================================
 # St. Joseph International School, Narinda (SJIS)
 # Bare-Metal / Native VPS Deployment Script (Ubuntu/Debian)
-# Target Domain: narinda.sjis.edu.bd
+# Target Domain: sjisn.edu.bd
 # ==============================================================================
 
 CYAN='\033[0;36m'
@@ -61,8 +61,8 @@ if [ -d "/etc/systemd/system" ] && [ "$EUID" -eq 0 ]; then
     echo -e "${GREEN}[✓] Systemd services enabled and started.${NC}"
 
     if [ -d "/etc/nginx/sites-available" ]; then
-        cp nginx/narinda.sjis.edu.bd.conf /etc/nginx/sites-available/
-        ln -sf /etc/nginx/sites-available/narinda.sjis.edu.bd.conf /etc/nginx/sites-enabled/
+        cp nginx/sjisn.edu.bd.conf /etc/nginx/sites-available/
+        ln -sf /etc/nginx/sites-available/sjisn.edu.bd.conf /etc/nginx/sites-enabled/
         nginx -t && systemctl reload nginx
         echo -e "${GREEN}[✓] Nginx configuration activated.${NC}"
     fi
@@ -70,11 +70,11 @@ else
     echo -e "${YELLOW}[!] Not running as root or systemd not accessible.${NC}"
     echo -e "    Manual steps:"
     echo -e "    - sudo cp systemd/*.service /etc/systemd/system/"
-    echo -e "    - sudo cp nginx/narinda.sjis.edu.bd.conf /etc/nginx/sites-available/"
-    echo -e "    - sudo ln -s /etc/nginx/sites-available/narinda.sjis.edu.bd.conf /etc/nginx/sites-enabled/"
+    echo -e "    - sudo cp nginx/sjisn.edu.bd.conf /etc/nginx/sites-available/"
+    echo -e "    - sudo ln -s /etc/nginx/sites-available/sjisn.edu.bd.conf /etc/nginx/sites-enabled/"
     echo -e "    - sudo systemctl daemon-reload && sudo systemctl restart sjis-backend sjis-frontend nginx"
 fi
 
 echo -e "\n${GREEN}====================================================================${NC}"
-echo -e "${GREEN}  ✓ Native VPS Setup Completed for narinda.sjis.edu.bd              ${NC}"
+echo -e "${GREEN}  ✓ Native VPS Setup Completed for sjisn.edu.bd                     ${NC}"
 echo -e "${GREEN}====================================================================${NC}"
